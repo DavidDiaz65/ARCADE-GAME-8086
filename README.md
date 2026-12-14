@@ -9,7 +9,7 @@ Proyecto final de Arquitectura de Computadoras, basado en la serie
 
 ## Video
 
-[Enlace de YouTube](PEGAR_ENLACE_AQUI)
+[Enlace de YouTube](https://youtu.be/5Mkd726wPHY)
 
 ## Requisitos
 
